@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="546" viewBox="0 0 720 546" font-family="monospace" font-size="16">
+<style>.on,.blink,.cur{opacity:0}.on{animation:v 0.01s forwards}.blink{animation:b 1s step-end infinite}@keyframes v{from,to{opacity:1}}@keyframes b{0%{opacity:1}50%{opacity:0}}@keyframes k0{to{transform:translateX(57.6px)}}.l0{animation:k0 0.36s steps(6) 0.85s forwards}@keyframes k1{to{transform:translateX(134.4px)}}.l1{animation:k1 0.17s steps(14) 1.51s forwards}@keyframes k2{to{transform:translateX(124.8px)}}.l2{animation:k2 0.78s steps(13) 2.13s forwards}@keyframes k3{to{transform:translateX(364.8px)}}.l3{animation:k3 0.46s steps(38) 3.21s forwards}@keyframes k4{to{transform:translateX(441.6px)}}.l4{animation:k4 0.55s steps(46) 3.76s forwards}@keyframes k5{to{transform:translateX(115.2px)}}.l5{animation:k5 0.72s steps(12) 4.77s forwards}@keyframes k6{to{transform:translateX(422.4px)}}.l6{animation:k6 0.53s steps(44) 5.79s forwards}@keyframes k7{to{transform:translateX(480.0px)}}.l7{animation:k7 0.60s steps(50) 6.41s forwards}@keyframes k8{to{transform:translateX(307.2px)}}.l8{animation:k8 0.38s steps(32) 7.11s forwards}@keyframes k9{to{transform:translateX(508.8px)}}.l9{animation:k9 0.64s steps(53) 7.60s forwards}@keyframes k10{to{transform:translateX(115.2px)}}.l10{animation:k10 0.72s steps(12) 8.68s forwards}@keyframes k11{to{transform:translateX(384.0px)}}.l11{animation:k11 0.48s steps(40) 9.70s forwards}@keyframes k12{to{transform:translateX(278.4px)}}.l12{animation:k12 0.35s steps(29) 10.28s forwards}@keyframes k13{to{transform:translateX(460.8px)}}.l13{animation:k13 0.58s steps(48) 10.73s forwards}@keyframes k14{to{transform:translateX(115.2px)}}.l14{animation:k14 0.72s steps(12) 11.76s forwards}@keyframes k15{to{transform:translateX(624.0px)}}.l15{animation:k15 0.78s steps(65) 12.78s forwards}@keyframes k16{to{transform:translateX(316.8px)}}.l16{animation:k16 0.40s steps(33) 13.66s forwards}</style>
+<rect width="720" height="546" rx="12" fill="#0d1117"/><circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+<text x="28" y="72" fill="#3fb950" class="on" style="animation-delay:0.50s">$</text>
+<text x="47.2" y="72" fill="#e6edf3" textLength="57.6" xml:space="preserve">whoami</text>
+<rect class="l0" x="47.2" y="54" width="59.6" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.36s 0.85s"><rect class="l0" x="47.2" y="57" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="98" fill="#9da7b3" textLength="134.4" xml:space="preserve">Ibrahim Mursal</text>
+<rect class="l1" x="28.0" y="80" width="136.4" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.17s 1.51s"><rect class="l1" x="28.0" y="83" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28" y="124" fill="#3fb950" class="on" style="animation-delay:1.78s">$</text>
+<text x="47.2" y="124" fill="#e6edf3" textLength="124.8" xml:space="preserve">cat about.txt</text>
+<rect class="l2" x="47.2" y="106" width="126.8" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.78s 2.13s"><rect class="l2" x="47.2" y="109" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="150" fill="#9da7b3" textLength="364.8" xml:space="preserve">Computer Engineering student in Erbil.</text>
+<rect class="l3" x="28.0" y="132" width="366.8" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.46s 3.21s"><rect class="l3" x="28.0" y="135" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="176" fill="#9da7b3" textLength="441.6" xml:space="preserve">I build websites and apps for shops and cafés.</text>
+<rect class="l4" x="28.0" y="158" width="443.6" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.55s 3.76s"><rect class="l4" x="28.0" y="161" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28" y="202" fill="#3fb950" class="on" style="animation-delay:4.42s">$</text>
+<text x="47.2" y="202" fill="#e6edf3" textLength="115.2" xml:space="preserve">cat work.txt</text>
+<rect class="l5" x="47.2" y="184" width="117.2" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.72s 4.77s"><rect class="l5" x="47.2" y="187" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="228" fill="#9da7b3" textLength="422.4" xml:space="preserve">Owlava           software studio, co-founder</text>
+<rect class="l6" x="28.0" y="210" width="424.4" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.53s 5.79s"><rect class="l6" x="28.0" y="213" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="254" fill="#9da7b3" textLength="480.0" xml:space="preserve">Freelance        client websites and data projects</text>
+<rect class="l7" x="28.0" y="236" width="482.0" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.60s 6.41s"><rect class="l7" x="28.0" y="239" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="280" fill="#9da7b3" textLength="307.2" xml:space="preserve">Jir Home         smart home work</text>
+<rect class="l8" x="28.0" y="262" width="309.2" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.38s 7.11s"><rect class="l8" x="28.0" y="265" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="306" fill="#9da7b3" textLength="508.8" xml:space="preserve">Revge            internship at an AI company in Erbil</text>
+<rect class="l9" x="28.0" y="288" width="510.8" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.64s 7.60s"><rect class="l9" x="28.0" y="291" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28" y="332" fill="#3fb950" class="on" style="animation-delay:8.33s">$</text>
+<text x="47.2" y="332" fill="#e6edf3" textLength="115.2" xml:space="preserve">ls projects/</text>
+<rect class="l10" x="47.2" y="314" width="117.2" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.72s 8.68s"><rect class="l10" x="47.2" y="317" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="358" fill="#9da7b3" textLength="384.0" xml:space="preserve">tillroll         virtual receipt printer</text>
+<rect class="l11" x="28.0" y="340" width="386.0" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.48s 9.70s"><rect class="l11" x="28.0" y="343" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="384" fill="#9da7b3" textLength="278.4" xml:space="preserve">Café Faim        café website</text>
+<rect class="l12" x="28.0" y="366" width="280.4" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.35s 10.28s"><rect class="l12" x="28.0" y="369" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="410" fill="#9da7b3" textLength="460.8" xml:space="preserve">Sha Perfume      label printer and web catalogue</text>
+<rect class="l13" x="28.0" y="392" width="462.8" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.58s 10.73s"><rect class="l13" x="28.0" y="395" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28" y="436" fill="#3fb950" class="on" style="animation-delay:11.41s">$</text>
+<text x="47.2" y="436" fill="#e6edf3" textLength="115.2" xml:space="preserve">cat info.txt</text>
+<rect class="l14" x="47.2" y="418" width="117.2" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.72s 11.76s"><rect class="l14" x="47.2" y="421" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="462" fill="#9da7b3" textLength="624.0" xml:space="preserve">Degree           Computer Engineering, Tishk University, 4th year</text>
+<rect class="l15" x="28.0" y="444" width="626.0" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.78s 12.78s"><rect class="l15" x="28.0" y="447" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28.0" y="488" fill="#9da7b3" textLength="316.8" xml:space="preserve">Location         Erbil, Kurdistan</text>
+<rect class="l16" x="28.0" y="470" width="318.8" height="25" fill="#0d1117"/>
+<g class="cur" style="animation:v 0.40s 13.66s"><rect class="l16" x="28.0" y="473" width="9" height="19" fill="#e6edf3"/></g>
+<text x="28" y="514" fill="#3fb950" class="on" style="animation-delay:14.15s">$</text>
+<rect class="blink" style="animation-delay:14.50s" x="47.2" y="499" width="9" height="19" fill="#e6edf3"/>
+<rect width="720" height="546" rx="12" fill="none" stroke="#30363d"/>
+</svg>
